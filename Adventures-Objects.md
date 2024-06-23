@@ -1,5 +1,3 @@
-## Object Breakdowns
-
 ### GeoJSON Object
 ```javascript
 {
