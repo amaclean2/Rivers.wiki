@@ -1,3 +1,5 @@
+## Object Breakdowns
+
 ### GeoJSON Object
 ```javascript
 {
@@ -6,8 +8,10 @@
 }
 ```
 
-**Description:**  
-Each feature in a GeoJSON object is a [GeoJSON Feature](#geojson-feature)  
+|Key|Type|Description|
+|--|--|--|
+|`type`|"FeatureCollection"| |
+|`features`|[GeoJSON-Feature](#geojson-feature)[]| | 
 
 ### GeoJSON Feature
 ```javascript
@@ -26,34 +30,32 @@ Each feature in a GeoJSON object is a [GeoJSON Feature](#geojson-feature)
 }
 ```
 
-**Description:**  
-`id` is the feature id, used to call the feature individually  
-`adventureName` is the name of the feature  
-`color` denotes the path color on the map  
+|Key|Type|Description|
+|--|--|--|
+|`type`|"Feature"| |
+|`geometry`|Object| |
+|`geometry.type`|`Point | Linestring`| |
+|`geometry.coordinates`|[Float, Float]|An array of two floats representing, longitude and latitude|
+|`id`|Int|The feature id|
+|`properties`|Object| |
+|`properties.adventureType`|[AdventureType](#adventuretype)| |
+|`properties.adventureName`|String|The name of the adventure|
+|`properties.color`|String|The line color portrayed on the map|
 
 ### AdventureType
 ```javascript
 enum('ski' | 'climb' | 'hike' | 'bike' | 'skiApproach')
 ```
 
-**Description:**  
-The available adventure types to choose from
-
 ### Coordinates Object
 ```javascript
 {
-  lat: Double,
-  lng: Double
+  lat: Float,
+  lng: Float
 }
 ```
-
-**Description:**  
-The longitude, and latitude arranged in an array. Used for GeoJSON structures.
 
 ### GeoJSON Coordinates Object
 ```javascript
 [lng, lat]
 ```
-
-**Description:**  
-The latitude and longitude of a point. Any coordinates will be formated like this unless in a GeoJSON object.
