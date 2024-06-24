@@ -26,7 +26,8 @@
 |`zone_name`|String| |
 |`id`|Int| |
 |`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
-|`approach`|String|A description of the approach path to the given zone|  
+|`bio`|String| |
+|`approach`|String|A description of the approach path to the given zone|
 |`date_created`|Int|A js timestamp denoting when the zone was created|    
 |`creator_id`|Int|Maps to a user id that created the adventure|
 |`creator_name`|String|Formatted as `first_name last_name` of the user that created this adventure|
