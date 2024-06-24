@@ -7,7 +7,7 @@ The response will be a geoJSON object with a list of adventures that fall into t
 
 This API doesn't require an auth token because it is meant to be able to be used without loggin in to either the website or the app. All data regarding any users is restricted from this call.
 
-### Adventures Endpoint
+### Endpoint
 ```bash
 https://api.sundaypeak.com/adventures/all?type=<AdventureType>
 
