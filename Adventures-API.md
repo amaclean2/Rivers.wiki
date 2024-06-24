@@ -9,20 +9,20 @@ This API doesn't require an auth token because it is meant to be able to be used
 
 ### Adventures Endpoint
 ```bash
-https://api.sundaypeak.com/adventures/all?type=<adventure_type>
+https://api.sundaypeak.com/adventures/all?type=<AdventureType>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
-The `<adventure_type>` variable is one of `enum` [Adventure Type](#adventuretype) below.  
+The `<adventure_type>` variable is one of `enum` [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)  
 
 **Response:**
 ```javascript
 {
   data: {
     adventures: {
-      <adventure_type>: {
+      <AdventureType>: {
         lines: GeoJSON-Object
         points: GeoJSON-Object
       }
@@ -35,5 +35,5 @@ The `<adventure_type>` variable is one of `enum` [Adventure Type](#adventuretype
 
 |Key|Type|Description|
 |--|--|--|
-|`lines`|[GeoJSON-Object](#geojson-object)|all the features in the adventures collection who's geo data consists of a path|
-|`points`|[GeoJSON-Object](#geojson-object)|all the features who's geo data are just a coordinate pair|
+|`lines`|[GeoJSON-Object](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#geojson-object)|all the features in the adventures collection who's geo data consists of a path|
+|`points`|[GeoJSON-Object](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#geojson-object)|all the features who's geo data are just a coordinate pair|
