@@ -59,7 +59,7 @@ The `lat` and `lng` variables is are both floating point numbers.
 }
 ```
 
-The [ShortZone](https://github.com/amaclean2/Rivers/wiki/Zones-Objects/_edit#short-zone-object) is an abridged version of the zone information when many zones are provided.
+The [ShortZone](https://github.com/amaclean2/Rivers/wiki/Zones-Objects#short-zone-object) is an abridged version of the zone information when many zones are provided.
 
 ## Get Individual Zone
 
