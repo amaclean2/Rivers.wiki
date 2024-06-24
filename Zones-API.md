@@ -4,39 +4,39 @@ This section describes the actions you can take on Zones with the Sunday Peak AP
 
 Top Level Zones are any zones that do not have a parent zone. This API is meant to fetch all the zones that will display on the map when no other zones are selected. The response will be a GeoJSON object with a list of zones as features that fall into this category.
 
-This API doesn't requre an auth token because it is meant to be able to be used without logging in to either the website or the app. All data regarding any users is restricted from this call.
+This API doesn't require an auth token because it is meant to be able to be used without logging in to either the website or the app. All data regarding any users is restricted from this call.
 
 ### Zones Endpoint
 ```bash
-https://api.sundaypeak.com/zones/all?type=<adventure_type>
+https://api.sundaypeak.com/zones/all?type=<AdventureType>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
-The `adventure_type` variable is one of `enum` [Adventure Type](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#adventuretype)
+The `AdventureType` variable is one of `enum` [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)
 
 **Response:**
 ```javascript
 {
   data: {
     zones: {
-      <adventure_type>: GeoJSON-Object
+      <AdventureType>: GeoJSON-Object
     }
   },
-  statusCode: Number
-  timestamp: Number
+  status_code: Int
+  timestamp: Int
 }
 ```
 
 **Description:**
-`GeoJSON-Object is a [mapping structure](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#geojson-object)
+`GeoJSON-Object is a [mapping structure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#geojson-object)
 
 ## Get Individual Zone
 
-An individual zone can be fetched with an id parameter. This API populates any data about a specific zone. The response will be structured as below, showing the pertinatent parameters about a zone.
+An individual zone can be fetched with an id parameter. This API populates any data about a specific zone. The response will be structured as below, showing the pertinent parameters about a zone.
 
-This API doesn't require an auth token because it is meant to be able to be used without loggin in to either the website or the app. All data regarding any users is restricted from this call.
+This API doesn't require an auth token because it is meant to be able to be used without logging in to either the website or the app. All data regarding any users is restricted from this call.
 
 ### Get Zone Endpoint
 ```bash
@@ -84,14 +84,14 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#adventuretype)|Zone adventure type|
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
 |`approach`|String|A description of the approach path to the given zone|  
-|`date_created`|Int|An js timestamp denoting when the zone was created|    
+|`date_created`|Int|A js timestamp denoting when the zone was created|    
 |`creator_id`|Int|Maps to a user id that created the adventure|
 |`creator_name`|String|Formatted as `first_name last_name` of the user that created this adventure|
 |`creator_email`|String|The email from the user account that created the adventure|
 |`creator_picture_url`|String|A url string of the user that created this adventure|
-|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#coordinates-object)| |  
+|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
 |`public`|Boolean|A boolean describing if the zone is public or private|
 |`adventures`|[AdventureObject](#sub-adventure-object)[]|Describing each sub adventure|
 |`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
@@ -112,11 +112,11 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#adventuretype)|Zone adventure type|
-|`adventure_id`|Int|Coorelates to the id of the adventure| 
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
+|`adventure_id`|Int|Correlates to the id of the adventure| 
 |`public`|Boolean|A boolean describing if the adventure is public or private|
 |`path`|[GeoJSONCoordinate](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#geojson-coordinates-object)[]| |
-|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#coordinates-object)| |
+|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
 ### Sub-zone Object
 ```javascript
@@ -131,10 +131,10 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#adventuretype)|Zone adventure type|
-|`zone_id`|Int|Coorelates to the id of the zone| 
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
+|`zone_id`|Int|Correlates to the id of the zone| 
 |`public`|Boolean|A boolean describing if the zone is public or private|
-|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#coordinates-object)| |
+|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
 ### Breadcrumb Object
 ```javascript
@@ -148,8 +148,8 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#adventuretype)|Zone adventure type|
-|`id`|Int|Coorelates to the id of the zone or adventure| 
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
+|`id`|Int|Correlates to the id of the zone or adventure| 
 |`name`|Boolean|The name of the zone or adventure|
 |`category_type`|[CategoryType](#category-type)|Describes an adventure or zone|
 
@@ -159,4 +159,4 @@ enum('adventure' | 'zone')
 ```
 
 **Description:**  
-Discriminating between an adventure and a zone
+Differentiating between an adventure and a zone
