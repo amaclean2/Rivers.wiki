@@ -1,7 +1,30 @@
+### Short Adventure
+```javascript
+{
+  id: Int,
+  adventure_name: String,
+  adventure_type: AdventureType,
+  difficulty: String,
+  rating: String,
+  nearby_city: String,
+  bio: String
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`id`|Int|*TODO: This should be converted to `adventure_id`*|
+|`adventure_name`|String| |
+|`adventure_type`|[AdventureType](#adventuretype)| | 
+|`difficulty`|String|The adventure difficulty score followed by ':' followed by the number of votes to calculate the average|
+|`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
+|`nearest_city`|String|City, State|
+|`bio`|String|Long form text of the adventure bio|
+
 ### GeoJSON Object
 ```javascript
 {
-  type: 'FeatureCollection,
+  type: "FeatureCollection",
   features: GeoJSONFeature[]
 }
 ```
@@ -14,9 +37,9 @@
 ### GeoJSON Feature
 ```javascript
 {
-  type: 'Feature,
+  type: "Feature",
   geometry: {
-    type: 'Point' | 'LineString'
+    type: "Point" | "LineString"
     coordinates: [lng, lat] | [lng, lat][]
   },
   id: Int
@@ -32,7 +55,7 @@
 |--|--|--|
 |`type`|"Feature"| |
 |`geometry`|Object| |
-|`geometry.type`|`Point | Linestring`| |
+|`geometry.type`|`"Point" or "Linestring"`| |
 |`geometry.coordinates`|[Float, Float]|An array of two floats representing, longitude and latitude|
 |`id`|Int|The feature id|
 |`properties`|Object| |
