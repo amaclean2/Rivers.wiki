@@ -37,3 +37,37 @@ The `<AdventureType>` variable is one of `enum` [AdventureType](https://github.c
 |--|--|--|
 |`lines`|[GeoJSON-Object](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#geojson-object)|all the features in the adventures collection who's geo data consists of a path|
 |`points`|[GeoJSON-Object](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#geojson-object)|all the features who's geo data are just a coordinate pair|
+
+## Get Adventures by Distance
+
+This API gets adventures ordered by distance from a specified `lat` and `lng`. In the root adventure view, the closest adventures to the current center point of the screen will be populated with this call. The response will be a list of abridged adventures that fall into this category.
+
+This API doesn't require an auth token because it is meant to be able to be used without logging in to either the website or the app. All data regarding any users is restricted from this call.
+
+### Endpoint
+```bash
+https://api.sundaypeak.com/adventures/distance?adventure_type=<AdventureType>&coordinates_lat=<Lat>&coordinates_lng=<Lng>&count=<Count>
+
+Content-Type: application/json
+HTTP Method: GET
+```
+
+The `<AdventureType>` variable is one of `enum` [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)  
+The `<Lat>` variable is a floating point number representing coordinate latitude  
+The `<Lng>` variable is a floating point number representing coordinate longitude  
+The `<Count>` variable is an Int determining the amount of adventures returned
+
+**Response:**
+```javascript
+{
+  data: {
+    adventures: ShortAdventure[]
+  },
+  status_code: Int
+  timestamp: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventure)|an abridged version of the adventure object for when many adventures are requested|
