@@ -56,3 +56,7 @@ HTTP Method: GET
   timestamp: Int
 }
 ```
+
+|Key|Type|Description|
+|--|--|--|
+|`zone`|[Zone](https://github.com/amaclean2/Rivers/wiki/Zones-Objects#zone-object)| |
