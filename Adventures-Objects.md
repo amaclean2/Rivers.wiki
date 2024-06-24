@@ -6,7 +6,7 @@
   adventure_type: AdventureType,
   difficulty: String,
   rating: String,
-  nearby_city: String,
+  nearest_city: String,
   bio: String
 }
 ```
