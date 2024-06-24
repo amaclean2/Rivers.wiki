@@ -15,7 +15,7 @@ Content-Type: application/json
 HTTP Method: GET
 ```
 
-The `<adventure_type>` variable is one of `enum` [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)  
+The `<AdventureType>` variable is one of `enum` [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)  
 
 **Response:**
 ```javascript
