@@ -37,6 +37,7 @@
 |`adventures`|[AdventureObject](#sub-adventure-object)[]|Describing each sub adventure|
 |`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
+|`nearest_city`|String| |
 |`images`|String[]|An array of image urls|
 
 ### Short Zone Object
