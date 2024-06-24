@@ -1,1 +1,1 @@
-Welcome to the Rivers wiki!
+Welcome to the Sunday Peak API wiki!
