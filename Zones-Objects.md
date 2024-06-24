@@ -28,6 +28,7 @@
 |`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
 |`bio`|String| |
 |`approach`|String|A description of the approach path to the given zone|
+|`nearest_city`|String| |
 |`date_created`|Int|A js timestamp denoting when the zone was created|    
 |`creator_id`|Int|Maps to a user id that created the adventure|
 |`creator_name`|String|Formatted as `first_name last_name` of the user that created this adventure|
@@ -38,7 +39,6 @@
 |`adventures`|[AdventureObject](#sub-adventure-object)[]|Describing each sub adventure|
 |`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
-|`nearest_city`|String| |
 |`images`|String[]|An array of image urls|
 
 ### Short Zone Object
