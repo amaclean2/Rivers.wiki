@@ -55,7 +55,7 @@
 |--|--|--|
 |`zone_name`|String| |
 |`zone_id`|Int| |
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type| 
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)| | 
 |`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
 
 ### Sub-adventure Object
