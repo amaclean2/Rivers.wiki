@@ -23,6 +23,8 @@
 
 |Key|Type|Description|
 |--|--|--|
+|`zone_name`|String| |
+|`id`|Int| |
 |`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
 |`approach`|String|A description of the approach path to the given zone|  
 |`date_created`|Int|A js timestamp denoting when the zone was created|    
@@ -36,6 +38,25 @@
 |`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
 |`images`|String[]|An array of image urls|
+
+### Short Zone Object
+```javascript
+{
+  zone_name: String,
+  zone_id: Int,
+  adventure_type: AdventureType,
+  bio: String,
+  nearest_city: String,
+  coordinates: CoordinatesObject
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`zone_name`|String| |
+|`zone_id`|Int| |
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type| 
+|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
 
 ### Sub-adventure Object
 ```javascript
