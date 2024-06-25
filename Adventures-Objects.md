@@ -1,4 +1,4 @@
-### Short Adventure
+# Short Adventure
 ```javascript
 {
   id: Int,
@@ -13,7 +13,7 @@
 
 |Key|Type|Description|
 |--|--|--|
-|`id`|Int|*TODO: This should be converted to `adventure_id`*|
+|`id`|Int| |
 |`adventure_name`|String| |
 |`adventure_type`|[AdventureType](#adventuretype)| | 
 |`difficulty`|String|The adventure difficulty score followed by ':' followed by the number of votes to calculate the average|
@@ -21,7 +21,7 @@
 |`nearest_city`|String|City, State|
 |`bio`|String|Long form text of the adventure bio|
 
-### GeoJSON Object
+## GeoJSON Object
 ```javascript
 {
   type: "FeatureCollection",
@@ -34,7 +34,7 @@
 |`type`|"FeatureCollection"| |
 |`features`|[GeoJSON-Feature](#geojson-feature)[]| | 
 
-### GeoJSON Feature
+## GeoJSON Feature
 ```javascript
 {
   type: "Feature",
@@ -63,12 +63,12 @@
 |`properties.adventureName`|String|The name of the adventure|
 |`properties.color`|String|The line color portrayed on the map|
 
-### AdventureType
+## AdventureType
 ```javascript
 enum('ski' | 'climb' | 'hike' | 'bike' | 'skiApproach')
 ```
 
-### Coordinates Object
+## Coordinates Object
 ```javascript
 {
   lat: Float,
@@ -76,7 +76,7 @@ enum('ski' | 'climb' | 'hike' | 'bike' | 'skiApproach')
 }
 ```
 
-### GeoJSON Coordinates Object
+## GeoJSON Coordinates Object
 ```javascript
 [lng, lat]
 ```
