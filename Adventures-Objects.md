@@ -7,7 +7,8 @@
   difficulty: String,
   rating: String,
   nearest_city: String,
-  bio: String
+  coordinates: Coordinates,
+  path: GeoJSONCoordinates[]?
 }
 ```
 
@@ -19,7 +20,8 @@
 |`difficulty`|String|The adventure difficulty score followed by ':' followed by the number of votes to calculate the average|
 |`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
 |`nearest_city`|String|City, State|
-|`bio`|String|Long form text of the adventure bio|
+|`coordinates`|[Coordinates](#coordinates-object)| |
+|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array. ***Note:** This property doesn't exist on all `shortAdventure` types*|
 
 ## GeoJSON Object
 ```javascript
@@ -32,7 +34,7 @@
 |Key|Type|Description|
 |--|--|--|
 |`type`|"FeatureCollection"| |
-|`features`|[GeoJSON-Feature](#geojson-feature)[]| | 
+|`features`|[GeoJSON Feature](#geojson-feature)[]| | 
 
 ## GeoJSON Feature
 ```javascript
