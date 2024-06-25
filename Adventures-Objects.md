@@ -1,7 +1,7 @@
 # Short Adventure
 ```javascript
 {
-  id: Int,
+  adventure_id: Int,
   adventure_name: String,
   adventure_type: AdventureType,
   difficulty: String,
