@@ -46,7 +46,9 @@ Content-Type: application/json
 HTTP Method: GET
 ```
 
-The `lat` and `lng` variables is are both floating point numbers.
+The `lat` and `lng` variables is are both floating point numbers.  
+
+***TODO:** Change `advenutre_type` to `type` as adventure_type is redundant. Also `coordinates_lat` and `coordinates_lng` can just be `lat` and `lng`.*
 
 ### Response
 ```javascript
