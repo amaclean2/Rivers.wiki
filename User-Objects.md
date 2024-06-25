@@ -38,6 +38,28 @@ user: {
 |`completed_adventures`|[Completed Adventure](#completed-adventure)[]| |
 |`todo_adventures`|[Todo Adventure](#todo-adventure)[]| |
 
+# Short User
+
+The `ShortUser` object contains the minimum user data required in a list of users. Any time a list of users is returned, the `ShortUser` object will describe the items included.
+
+```javascript
+short_user: {
+    user_id: Int
+    display_name: String
+    first_name: String
+    email: String
+    profile_picture_url: String
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`user_id`|Int| |
+|`display_name`|String|A concatenation of the user's first and last name|
+|`first_name`|String| |
+|`email`|String| |
+|`profile_picture_url`|String|A url string pointing to the Sunday Peak CDN|
+
 # Friend
 
 The friend object is a modified subset of the User object.
