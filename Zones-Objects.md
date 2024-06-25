@@ -1,3 +1,22 @@
+# Short Zone Object
+```javascript
+{
+  zone_id: Int,
+  zone_name: String,
+  adventure_type: AdventureType,
+  nearest_city: String,
+  coordinates: CoordinatesObject
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`zone_id`|Int| |
+|`zone_name`|String| |
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)| |
+|`nearest_city`|String|Formatted as `City, State`|
+|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
+
 # Zone Object
 ```javascript
 {
@@ -40,25 +59,6 @@
 |`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
 |`images`|String[]|An array of image urls|
-
-# Short Zone Object
-```javascript
-{
-  zone_id: Int,
-  zone_name: String,
-  adventure_type: AdventureType,
-  nearest_city: String,
-  coordinates: CoordinatesObject
-}
-```
-
-|Key|Type|Description|
-|--|--|--|
-|`zone_id`|Int| |
-|`zone_name`|String| |
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)| |
-|`nearest_city`|String|Formatted as `City, State`|
-|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
 ## Sub-adventure Object
 ```javascript
