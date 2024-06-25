@@ -58,8 +58,6 @@ The `<Lat>` variable is a floating point number representing coordinate latitude
 The `<Lng>` variable is a floating point number representing coordinate longitude  
 The `<Count>` variable is an Int determining the amount of adventures returned  
 
-***TODO:** Change `adventure_type` above to just `type`. `adventure_type` is redundant. Also, `coordinates_lat` and `coordinates_lng` can be simplified to `lat` and `lng`*
-
 ### Response
 ```javascript
 {
