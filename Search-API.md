@@ -34,7 +34,7 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|search_results|[ShortUser]()[]|A list of shortened user objects that meet the search criteria|
+|search_results|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)[]|A list of shortened user objects that meet the search criteria|
 |status_code|Int| |
 |timestamp|Int| |
 
