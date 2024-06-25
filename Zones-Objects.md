@@ -1,4 +1,4 @@
-### Zone Object
+# Zone Object
 ```javascript
 {
   zone_name: String,
@@ -41,13 +41,12 @@
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
 |`images`|String[]|An array of image urls|
 
-### Short Zone Object
+# Short Zone Object
 ```javascript
 {
-  zone_name: String,
   zone_id: Int,
+  zone_name: String,
   adventure_type: AdventureType,
-  bio: String,
   nearest_city: String,
   coordinates: CoordinatesObject
 }
@@ -55,12 +54,13 @@
 
 |Key|Type|Description|
 |--|--|--|
-|`zone_name`|String| |
 |`zone_id`|Int| |
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)| | 
-|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
+|`zone_name`|String| |
+|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)| |
+|`nearest_city`|String|Formatted as `City, State`|
+|`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
-### Sub-adventure Object
+## Sub-adventure Object
 ```javascript
 {
   adventure_type: AdventureType,
@@ -80,7 +80,7 @@
 |`path`|[GeoJSONCoordinate](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#geojson-coordinates-object)[]| |
 |`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
-### Sub-zone Object
+## Sub-zone Object
 ```javascript
 {
   adventure_type: AdventureType,
@@ -98,7 +98,7 @@
 |`public`|Boolean|A boolean describing if the zone is public or private|
 |`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
-### Breadcrumb Object
+## Breadcrumb Object
 ```javascript
 {
   adventure_type: AdventureType,
@@ -115,7 +115,7 @@
 |`name`|Boolean|The name of the zone or adventure|
 |`category_type`|[CategoryType](#category-type)|Describes an adventure or zone|
 
-### Category Type
+## Category Type
 ```javascript
 enum('adventure' | 'zone')
 ```
