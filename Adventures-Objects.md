@@ -13,7 +13,7 @@
 
 |Key|Type|Description|
 |--|--|--|
-|`id`|Int| |
+|`adventure_id`|Int| |
 |`adventure_name`|String| |
 |`adventure_type`|[AdventureType](#adventuretype)| | 
 |`difficulty`|String|The adventure difficulty score followed by ':' followed by the number of votes to calculate the average|
