@@ -27,10 +27,7 @@
   approach: String
   nearest_city: String
   date_created: Int
-  creator_id: Int
-  creator_name: String
-  creator_email: String
-  creator_picture_url: String
+  creator: ShortUser
   coordinates: CoordinatesObject
   public: Boolean
   adventures: ShortAdventure[]
@@ -49,10 +46,7 @@
 |`approach`|String|A description of the approach path to the given zone|
 |`nearest_city`|String| |
 |`date_created`|Int|A js timestamp denoting when the zone was created|    
-|`creator_id`|Int|Maps to a user id that created the adventure|
-|`creator_name`|String|Formatted as `first_name last_name` of the user that created this adventure|
-|`creator_email`|String|The email from the user account that created the adventure|
-|`creator_picture_url`|String|A url string of the user that created this adventure|
+|`creator`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)|The information about the creator of the zone
 |`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
 |`public`|Boolean|A boolean describing if the zone is public or private|
 |`adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventuret)[]|Describing each sub adventure|
