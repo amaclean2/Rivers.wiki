@@ -1,10 +1,10 @@
 # Short Zone Object
 ```javascript
 {
-  zone_id: Int,
-  zone_name: String,
-  adventure_type: AdventureType,
-  nearest_city: String,
+  zone_id: Int
+  zone_name: String
+  adventure_type: AdventureType
+  nearest_city: String
   coordinates: CoordinatesObject
 }
 ```
@@ -20,23 +20,23 @@
 # Zone Object
 ```javascript
 {
-  zone_name: String,
-  id: Int,
-  adventure_type: AdventureType,
-  bio: String,
-  approach: String,
-  nearest_city: String,
-  date_created: Int,
-  creator_id: Int,
-  creator_name: String,
-  creator_email: String,
-  creator_picture_url: String,
-  coordinates: CoordinatesObject,
-  public: Boolean,
-  adventures: SubAdventure[],
-  zones: SubZone[],
-  breadcrumb: BreadcrumbObject[],
-  images: String[]
+  zone_name: String
+  id: Int
+  adventure_type: AdventureType
+  bio: String
+  approach: String
+  nearest_city: String
+  date_created: Int
+  creator_id: Int
+  creator_name: String
+  creator_email: String
+  creator_picture_url: String
+  coordinates: CoordinatesObject
+  public: Boolean
+  adventures: ShortAdventure[]
+  zones: ShortZone[]
+  breadcrumb: BreadcrumbObject[]
+  images: String[
 }
 ```
 
@@ -55,48 +55,10 @@
 |`creator_picture_url`|String|A url string of the user that created this adventure|
 |`coordinates`|[CoordinatesObject](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |  
 |`public`|Boolean|A boolean describing if the zone is public or private|
-|`adventures`|[AdventureObject](#sub-adventure-object)[]|Describing each sub adventure|
-|`zones`|[ZoneObject](#sub-zone-object)[]|describing each sub zone|
+|`adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventuret)[]|Describing each sub adventure|
+|`zones`|[ShortZone](#short-zone)[]|describing each sub zone|
 |`breadcrumb`|[BreadcrumbObject](#breadcrumb-object)[]| |
 |`images`|String[]|An array of image urls|
-
-## Sub-adventure Object
-```javascript
-{
-  adventure_type: AdventureType,
-  adventure_name: String,
-  adventure_id: Int,
-  public: Boolean,
-  path: GeoJSONCoordinateObject[],
-  coordinates: CoordinatesObject
-}
-```
-
-|Key|Type|Description|
-|--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
-|`adventure_id`|Int|Correlates to the id of the adventure| 
-|`public`|Boolean|A boolean describing if the adventure is public or private|
-|`path`|[GeoJSONCoordinate](https://github.com/amaclean2/Rivers/blob/main/APIDocs/Adventures.md#geojson-coordinates-object)[]| |
-|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
-
-## Sub-zone Object
-```javascript
-{
-  adventure_type: AdventureType,
-  zone_name: String,
-  zone_id: Int,
-  public: Boolean,
-  coordinates: CoordinatesObject
-}
-```
-
-|Key|Type|Description|
-|--|--|--|
-|`adventure_type`|[AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)|Zone adventure type|
-|`zone_id`|Int|Correlates to the id of the zone| 
-|`public`|Boolean|A boolean describing if the zone is public or private|
-|`coordinates`|[Coordinates](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#coordinates-object)| |
 
 ## Breadcrumb Object
 ```javascript
