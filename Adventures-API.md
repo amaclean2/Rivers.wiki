@@ -72,4 +72,36 @@ The `<Count>` variable is an Int determining the amount of adventures returned
 |Key|Type|Description|
 |--|--|--|
 |`adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventure)|an abridged version of the adventure object for when many adventures are requested|
+
+# Get Individual Adventure
+
+An individual adventure can be fetched with an `id` parameter. This API populates any data about a specific adventure. The response will be structured as below, showing any pertinent parameters about an adventure.
+
+This API doesn't require an auth token because it is meant to be used without logging in to either the website or the app. All data regarding any users is restricted from this call when no auth token is provided.
+
+## Endpoint
+```bash
+https://api.sundaypeak.com/adventures/details?id=<AdventureId>&type=<AdventureType>
+
+Content-Type: application/json
+HTTP Method: GET
+```
+
+`AdventureId` is the id of the adventure requested  
+`AdventureType` is the type of the adventure requested. Type [AdventureType](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#adventuretype)  
+
+### Response
+```javascript
+{
+  data: {
+    adventure: Adventure
+  },
+  status_code: Int
+  timestamp: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|adventure|[Adventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects/#adventure)|A full adventure description|
   
