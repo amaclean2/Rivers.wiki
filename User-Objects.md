@@ -55,10 +55,10 @@ user: {
 |`user_site`|String|A url string depecting any website the user wishes to post in conjunction with their profile |
 |`profile_picture_url`|String|A url string pointing to the Sunday Peak CDN|
 |`email_opt_out`|Boolean|Describing whether the user has opted out of marketing emails|
-|`friends`|[Friend](#friend)[]| |
+|`friends`|[ShortUser](#short-user)[]| |
 |`images`|String[]| |
-|`completed_adventures`|[Completed Adventure](#completed-adventure)[]| |
-|`todo_adventures`|[Todo Adventure](#todo-adventure)[]| |
+|`completed_adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventure)[]| |
+|`todo_adventures`|[ShortAdventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects#short-adventure)[]| |
 
 |Key|Type|Description|
 |--|--|--|
