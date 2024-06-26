@@ -37,6 +37,7 @@
   nearest_city: String
   coordinates: Coordinates
   path: GeoJSONCoordinates[]?
+  points: GeoJSONCoordinates[]?
   season: String
   images: String[]
   breadcrumb: Breadcrumb
@@ -58,7 +59,8 @@
 |`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
 |`nearest_city`|String|City, State|
 |`coordinates`|[Coordinates](#coordinates-object)| |
-|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array. ***Note:** This property doesn't exist on all `shortAdventure` types*|
+|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
+|`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|This denotes the series of points to edit the path. It doesn't always equate to path in instances where path is matched to a road or trail.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
 |`public`|Boolean| |
 |`season`|String|A stringified array of booleans for each month|
 |`images`|String[]|A list of url strings for the image CDN|
