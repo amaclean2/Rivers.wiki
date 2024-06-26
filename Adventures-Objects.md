@@ -51,7 +51,7 @@
 |`adventure_name`|String| |
 |`adventure_type`|[AdventureType](#adventuretype)| | 
 |`bio`|String| | 
-|`creator`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/Users-Objects/#short-user)|Details about the creator of the adventure|
+|`creator`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)|Details about the creator of the adventure|
 |`difficulty`|String|The adventure difficulty score followed by ':' followed by the number of votes to calculate the average|
 |`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
 |`nearest_city`|String|City, State|
