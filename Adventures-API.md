@@ -103,5 +103,5 @@ HTTP Method: GET
 
 |Key|Type|Description|
 |--|--|--|
-|adventure|[Adventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects/#adventure)|A full adventure description|
+|adventure|[Adventure](https://github.com/amaclean2/Rivers/wiki/Adventures-Objects/#generic-adventure-object)|A full adventure description|
   
