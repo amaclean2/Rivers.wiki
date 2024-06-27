@@ -12,14 +12,15 @@ This query returns user data and needs an auth token to be used.
 ## Endpoint
 
 ```bash
-https://api.sundaypeak.com/search/users?id=<UserId>q=<SearchString>
+https://api.sundaypeak.com/search/users?id=<UserId>&friends=<AmongFriends>&q=<SearchString>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
-`SearchString` is a `string` type
-`UserId` is the id of the current user. This parameter is not required. If included, the results will not return the current user's friends.
+`SearchString` is a `string` type.  
+`UserId` is the id of the current user. This parameter is not required. If included, the results will not return the current user.  
+`AmongFriends` is a boolean to check only the user's friends.
 
 ### Response
 
@@ -47,13 +48,14 @@ This query sends a full-text search string and gets back a list of adventures ma
 ## Endpoint
 
 ```bash
-https://api.sundaypeak.com/search/adventures?q=<SearchString>
+https://api.sundaypeak.com/search/adventures?q=<SearchString>&id=<ZoneId>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
-`SearchString` is a `string` type
+`SearchString` is a `string` type.  
+`ZoneId` is the id of a parent zone. If this is provided, then no direct children will show up in the search. This parameter is not required.  
 
 ### Response
 
@@ -81,13 +83,14 @@ This query sends a full-text search string and gets back a list of zones matchin
 ## Endpoint
 
 ```bash
-https://api.sundaypeak.com/search/zoens?q=<SearchString>
+https://api.sundaypeak.com/search/zoens?q=<SearchString>&id=<ZoneId>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
-`SearchString` is a `string` type
+`SearchString` is a `string` type.  
+`ZoneId` is the id of a parent zone. If this is provided, then no direct children will show up in the search. This parameter is not required.  
 
 ### Response
 
