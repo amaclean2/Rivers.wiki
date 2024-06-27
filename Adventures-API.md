@@ -47,7 +47,7 @@ This API doesn't require an auth token because it is meant to be able to be used
 
 ## Endpoint
 ```bash
-https://api.sundaypeak.com/adventures/distance?adventure_type=<AdventureType>&coordinates_lat=<Lat>&coordinates_lng=<Lng>&count=<Count>
+https://api.sundaypeak.com/adventures/distance?type=<AdventureType>&lat=<Lat>&lng=<Lng>&count=<Count>
 
 Content-Type: application/json
 HTTP Method: GET
