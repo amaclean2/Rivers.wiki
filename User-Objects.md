@@ -36,7 +36,7 @@ The User object contains all the relevant data about a given user. When a login,
     user_site: String
     profile_picture_url: String
     email_opt_out: Boolean
-    friends: Friend[]
+    friends: ShortUser[]
     images: String[]
     completed_adventures: CompletedAdventure[]
     todo_adventures: TodoAdventure[]
