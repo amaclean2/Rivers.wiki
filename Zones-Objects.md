@@ -33,7 +33,7 @@
   adventures: ShortAdventure[]
   zones: ShortZone[]
   breadcrumb: BreadcrumbObject[]
-  images: String[
+  images: String[]
 }
 ```
 
