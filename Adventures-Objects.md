@@ -64,7 +64,7 @@
 |`public`|Boolean| |
 |`season`|String|A stringified array of booleans for each month|
 |`images`|String[]|A list of url strings for the image CDN|
-|`breadcrumb`|[BreadcrumbObject[]](https://github.com/amaclean2/Rivers/wiki/Zones-Objects#breadcrumb-object)| |
+|`breadcrumb`|[Breadcrumb Object](https://github.com/amaclean2/Rivers/wiki/Zones-Objects#breadcrumb-object)[]| |
 |`todo_users`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)[]|The users that want to complete this adventure|
 |`completed_users`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)[]|The users that have completed this adventure|
 
