@@ -38,6 +38,7 @@
   coordinates: Coordinates
   path: GeoJSONCoordinates[]?
   points: GeoJSONCoordinates[]?
+  elevations: [Double, Double][]?
   season: String
   images: String[]
   breadcrumb: BreadcrumbObject[]
@@ -61,6 +62,7 @@
 |`coordinates`|[Coordinates](#coordinates-object)| |
 |`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
 |`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|This denotes the series of points to edit the path. It doesn't always equate to path in instances where path is matched to a road or trail.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
+|`elevations`|[Double, Double][]|The first number in the pair is the elevation of the point, the second number is the distance from the start of the path so the points can be graphed. `elevations` will only be populated if `path` is, otherwise it will be an empty set.
 |`public`|Boolean| |
 |`season`|String|A stringified array of booleans for each month|
 |`images`|String[]|A list of url strings for the image CDN|
