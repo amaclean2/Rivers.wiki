@@ -12,13 +12,14 @@ This query returns user data and needs an auth token to be used.
 ## Endpoint
 
 ```bash
-https://api.sundaypeak.com/search/users?q=<SearchString>
+https://api.sundaypeak.com/search/users?id=<UserId>q=<SearchString>
 
 Content-Type: application/json
 HTTP Method: GET
 ```
 
 `SearchString` is a `string` type
+`UserId` is the id of the current user. This parameter is not required. If included, the results will not return the current user's friends.
 
 ### Response
 
