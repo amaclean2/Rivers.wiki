@@ -60,9 +60,9 @@
 |`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
 |`nearest_city`|String|City, State|
 |`coordinates`|[Coordinates](#coordinates-object)| |
-|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
-|`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|This denotes the series of points to edit the path. It doesn't always equate to path in instances where path is matched to a road or trail.  **Note:** *This property doesn't exist on all `shortAdventure` types*|
-|`elevations`|[Double, Double][]|The first number in the pair is the elevation of the point, the second number is the distance from the start of the path so the points can be graphed. `elevations` will only be populated if `path` is, otherwise it will be an empty set.
+|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array.  **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
+|`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|This denotes the series of points to edit the path. It doesn't always equate to the length of path in instances where path is matched to a road or trail.  **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
+|`elevations`|[Double, Double][]|The first number in the pair is the elevation of the point, the second number is the distance from the start of the path so the points can be graphed. `elevations` will only be populated if `path` is, otherwise it will be an empty set. **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
 |`public`|Boolean| |
 |`season`|String|A stringified array of booleans for each month|
 |`images`|String[]|A list of url strings for the image CDN|
@@ -85,12 +85,91 @@
 
 |Key|Type|Description|
 |--|--|--|
+|`genericAdventureObject`|[GenericAdventureObject](#generic-adventure-object)| |
 |`avg_angle`|Int| |
 |`max_angle`|Int| | 
 |`aspect`|String|Cardinal compass directions "XX"|
 |`summit_elevation`|Int|In feet|  
 |`base_elevation`|Int|In feet| 
 |`exposure`|Int|Scale of 0-5| 
+
+## Climb Adventure Object
+```javascript
+{
+  ...GenericAdventureObject
+  first_ascent: String
+  pitches: Int
+  protection: String
+  approach: String
+  climb_type: ClimbType
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`genericAdventureObject`|[GenericAdventureObject](#generic-adventure-object)| |
+|`first_ascent`|String|Name or bio of the first ascent of the climb|
+|`pitches`|Int|Number of pitches of the climb| 
+|`protection`|String|A description of what protection is needed to complete the climb|
+|`approach`|String|A description of the approach to the climb|  
+|`climb_type`|[ClimbType](#climbtype)|Enum describing the type of the climb|
+
+## Hike Adventure Object
+```javascript
+{
+  ...GenericAdventureObject
+  summit_elevation: Int
+  base_elevation: Int
+  climb: Int
+  descent: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`genericAdventureObject`|[GenericAdventureObject](#generic-adventure-object)| |
+|`summit_elevation`|Int|Highest elevation of the hike|
+|`base_elevation`|Int|Lowest elevation of the hike| 
+|`climb`|Int|The amount of elevation gain throughout the hike|
+|`descent`|Int|The amount of elevation lost throughout the hike|  
+
+## Bike Adventure Object
+```javascript
+{
+  ...GenericAdventureObject
+  summit_elevation: Int
+  base_elevation: Int
+  climb: Int
+  descent: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`genericAdventureObject`|[GenericAdventureObject](#generic-adventure-object)| |
+|`summit_elevation`|Int|Highest elevation of the hike|
+|`base_elevation`|Int|Lowest elevation of the hike| 
+|`climb`|Int|The amount of elevation gain throughout the hike|
+|`descent`|Int|The amount of elevation lost throughout the hike| 
+
+## Ski Approach Adventure Object
+```javascript
+{
+  ...GenericAdventureObject
+  summit_elevation: Int
+  base_elevation: Int
+  gear: String
+  exposure: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`genericAdventureObject`|[GenericAdventureObject](#generic-adventure-object)| |
+|`summit_elevation`|Int|Highest elevation of the hike|
+|`base_elevation`|Int|Lowest elevation of the hike| 
+|`gear`|String|A stringified JSON list of booleans coorelating to each item in the gear list. TODO: parse this list.|
+|`exposure`|Int|A rating from 0-5 of the exposure of the approach| 
 
 ## GeoJSON Object
 ```javascript
@@ -133,6 +212,11 @@
 |`properties.adventureType`|[AdventureType](#adventuretype)| |
 |`properties.adventureName`|String|The name of the adventure|
 |`properties.color`|String|The line color portrayed on the map|
+
+## ClimbType
+```javascript
+enum('sport' | 'boulder' | 'trad' | 'alpine' | 'ice')
+```
 
 ## AdventureType
 ```javascript
