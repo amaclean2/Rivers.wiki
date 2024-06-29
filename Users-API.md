@@ -65,6 +65,61 @@ HTTP Method: POST
 |`message`|String|The text sent back describing what went wrong|
 |`handled`|Boolean|Describes whether the error was described and caught before the final return or not|
 |`request_body`|[RequestBody](https://github.com/amaclean2/Rivers/wiki/User-Objects#request-body)| |
-|`code_error`|Object|gives the iternal description of the error if it was handled. Can give more context to the error|
+|`code_error`|Object|gives the internal description of the error if it was handled. Can give more context to the error|
 |`status_code`|Int|The code of the returned error|
 
+# Get a User From a Token
+
+If a user is already logged in on a device, web or native, then there will be a token present. If a token is provided then the user doesn't need to re-authenticate. They can send the token to the server to get the user object.  
+
+This request returns all information in the user object relevant to Sunday Peak. Sensitive information such as password hashes aren't included.  
+
+## Endpoint
+
+```bash
+https://api.sundaypeak.com/users/loggedIn
+
+Content-Type: "application/json"
+
+HTTP Method: GET
+
+Bearer token: "Bearer <AuthToken>"
+```
+
+`AuthToken` is the jwt string returned when signing up or logging in to Sunday Peak. 
+
+### Response
+```javascript
+{
+    data: {
+        user: User
+    },
+    status_code: Int,
+    timestamp: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`user`|[User](https://github.com/amaclean2/Rivers/wiki/User-Objects#user)| |
+
+### Error Response
+```javascript
+{
+    error: {
+        message: String,
+        handled: Boolean,
+        request_body: Object,
+        code_error: String | Object
+    },
+    status_code: Int
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`message`|String|The text sent back describing what went wrong|
+|`handled`|Boolean|Describes whether the error was described and caught before the final return or not|
+|`request_body`|[RequestBody](https://github.com/amaclean2/Rivers/wiki/User-Objects#request-body)| |
+|`code_error`|Object|gives the iternal description of the error if it was handled. Can give more context to the error|
+|`status_code`|Int|The code of the returned error|
