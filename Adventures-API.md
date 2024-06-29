@@ -79,6 +79,8 @@ An individual adventure can be fetched with an `id` parameter. This API populate
 
 This API doesn't require an auth token because it is meant to be used without logging in to either the website or the app. All data regarding any users is restricted from this call when no auth token is provided.
 
+TODO: When an id is selected with an adventure type that doesn't match, give a meaningful error message back to the user.
+
 ## Endpoint
 ```bash
 https://api.sundaypeak.com/adventures/details?id=<AdventureId>&type=<AdventureType>
