@@ -36,10 +36,8 @@
   rating: String
   nearest_city: String
   coordinates: Coordinates
-  path: GeoJSONCoordinates[]?
-  points: GeoJSONCoordinates[]?
-  elevations: [Double, Double][]?
-  season: String
+  path_parameters: PathParameters
+  season: Boolean[]
   images: String[]
   breadcrumb: BreadcrumbObject[]
   todo_users: ShortUser[]
@@ -60,11 +58,9 @@
 |`rating`|String|The adventure rating score followed by ':' followed by the number of votes to calculate the average|
 |`nearest_city`|String|City, State|
 |`coordinates`|[Coordinates](#coordinates-object)| |
-|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|If the current adventure has a map path associated with it, this will be an array of coordinates otherwise an empty array.  **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
-|`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|This denotes the series of points to edit the path. It doesn't always equate to the length of path in instances where path is matched to a road or trail.  **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
-|`elevations`|[Double, Double][]|The first number in the pair is the elevation of the point, the second number is the distance from the start of the path so the points can be graphed. `elevations` will only be populated if `path` is, otherwise it will be an empty set. **Note:** *This property doesn't exist on all adventure types. It is only on adventures with a path on the map*|
+|`path_parameters`|[PathParameters](#path-parameters)|All the path data in the object|
 |`public`|Boolean| |
-|`season`|String|A stringified array of booleans for each month|
+|`season`|Boolean[]|An array of booleans for each month|
 |`images`|String[]|A list of url strings for the image CDN|
 |`breadcrumb`|[Breadcrumb Object](https://github.com/amaclean2/Rivers/wiki/Zones-Objects#breadcrumb-object)[]| |
 |`todo_users`|[ShortUser](https://github.com/amaclean2/Rivers/wiki/User-Objects#short-user)[]|The users that want to complete this adventure|
@@ -212,6 +208,22 @@
 |`properties.adventureType`|[AdventureType](#adventuretype)| |
 |`properties.adventureName`|String|The name of the adventure|
 |`properties.color`|String|The line color portrayed on the map|
+
+## Path Parameters
+```javascript
+{
+  path: [lng, lat][]
+  points: [lng, lat][]
+  elevations: [elevation, distance][]
+}
+```
+
+|Key|Type|Description|
+|--|--|--|
+|`path`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|An array of coordinate pairs that adhere to GeoJSON coordinates
+|`points`|[GeoJSON Coordinates](#geojson-coordinates-object)[]|An array of coordinate pairs that adhere to GeoJSON coordinates. Points are the coordinates that the user selects to create a path. If a condition where the path is mapped to a line, then `points` and `path` will not be the same coordinates, otherwise they will be.
+|`elevations`|[Double, Double][]| These are the elevations along the points of a line. Each point contains a pair, the first of is the elevation of the point, the second is the distance from the start of the path. This way the profile of a path can be graphed.
+
 
 ## ClimbType
 ```javascript
