@@ -190,8 +190,8 @@
   },
   id: Int
   properties: {
-    adventureType: adventureType
-    adventureName: String
+    type: adventureType
+    name: String
     color: String
   }
 }
@@ -205,8 +205,8 @@
 |`geometry.coordinates`|[Float, Float]|An array of two floats representing, longitude and latitude|
 |`id`|Int|The feature id|
 |`properties`|Object| |
-|`properties.adventureType`|[AdventureType](#adventuretype)| |
-|`properties.adventureName`|String|The name of the adventure|
+|`properties.type`|[AdventureType](#adventuretype)| |
+|`properties.name`|String|The name of the adventure|
 |`properties.color`|String|The line color portrayed on the map|
 
 ## Path Parameters
